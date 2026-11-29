@@ -3,7 +3,6 @@
 
 > I cleaned and analysed e-commerce clothing reviews in Python, then built an interactive Power BI dashboard to show customer sentiment, ratings and product-level recommendation trends.
 
-![Dashboard Preview](images/dashboard_preview.png)
 
 ---
 
