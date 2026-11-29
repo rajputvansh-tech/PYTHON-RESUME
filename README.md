@@ -54,7 +54,7 @@ This is one of my first complete projects. I wanted to practise the full flow of
 | Libraries | Pandas |
 | Visualisation | Power BI Desktop |
 | Data Format | CSV |
-| Environment | Jupyter Notebook / VS Code |
+| Environment | VS Code |
 | Version Control | Git & GitHub |
 
 ---
@@ -177,8 +177,6 @@ Both the **cleaned dataset** and the **analysis tables** were saved as CSV files
 │   └── data_cleaning_and_analysis.ipynb
 ├── powerbi/
 │   └── customer_sentiment_dashboard.pbix
-├── images/
-│   └── dashboard_preview.png
 └── README.md
 ```
 
