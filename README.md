@@ -200,7 +200,7 @@ Both the **cleaned dataset** and the **analysis tables** were saved as CSV files
 - Add visualisations in Python using Matplotlib / Seaborn
 - Build a simple predictive model for recommendation
 - Add a time trend analysis if the dataset includes dates
-- Publish the dashboard online and add the link here
+
 
 ---
 
