@@ -206,7 +206,7 @@ Both the **cleaned dataset** and the **analysis tables** were saved as CSV files
 
 ## 📬 Contact
 
-**Your Name**
+**Your Name** RAJPUT VANSH
 - 🔗 LinkedIn: [your-linkedin-url](https://www.linkedin.com/in/rajputvansh/)
 
 ⭐ If you found this project useful, feel free to star the repository!
